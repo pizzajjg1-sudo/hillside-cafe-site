@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hillside Neighborhood Cafe and Pub</title>
+    <meta
+      name="description"
+      content="Hillside Neighborhood Cafe and Pub is a cozy neighborhood bar and restaurant in Ansonia, Connecticut with comfort food, weekly specials, and a welcoming pub atmosphere."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Libre+Franklin:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Sticky site header and navigation -->
+    <header class="site-header" id="top">
+      <nav class="navbar container" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Hillside Neighborhood Cafe and Pub home">
+          <span class="brand-mark">HN</span>
+          <span class="brand-text">
+            <strong>Hillside</strong>
+            <span>Neighborhood Cafe and Pub</span>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Toggle navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-menu" id="nav-menu">
+          <a href="#about">About</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#menu">Menu</a>
+          <a href="#specials">Specials</a>
+          <a href="#location">Hours &amp; Location</a>
+          <a href="#social">Social</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Homepage hero section -->
+      <section class="hero section">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <div class="container hero-layout">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Ansonia, Connecticut</p>
+            <h1>Hillside Neighborhood Cafe and Pub</h1>
+            <p class="hero-tagline">
+              Your favorite neighborhood cafe and pub in Ansonia
+            </p>
+            <p class="hero-description">
+              Cozy booths, comfort food, game-day energy, and a bar that feels
+              like it has always been part of the neighborhood.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#menu">View Menu</a>
+              <a class="button button-secondary" href="tel:12037322451">Call Now</a>
+            </div>
+          </div>
+
+          <aside class="hero-card reveal" aria-label="Restaurant highlights">
+            <p class="hero-card-label">Neighborhood Favorite</p>
+            <div class="hero-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1200&q=80"
+                alt="Warmly lit pub bar with bottles and wood finishes"
+              />
+            </div>
+            <div class="hero-card-details">
+              <div>
+                <strong>Comfort Food</strong>
+                <span>Smoked favorites, burgers, wings, and desserts</span>
+              </div>
+              <div>
+                <strong>Game-Day Atmosphere</strong>
+                <span>Perfect for watching the game with friends</span>
+              </div>
+              <div>
+                <strong>Open Late</strong>
+                <span>Serving the neighborhood all week long</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- About section -->
+      <section class="section" id="about">
+        <div class="container about-layout">
+          <div class="section-copy reveal">
+            <p class="eyebrow">About</p>
+            <h2>Old-school pub warmth with a true neighborhood feel.</h2>
+            <p>
+              Hillside Neighborhood Cafe and Pub is a cozy, old-school bar and
+              restaurant known for great food, friendly staff, and a welcoming
+              community atmosphere. Perfect for watching games, enjoying comfort
+              food, and hanging out with friends.
+            </p>
+          </div>
+
+          <div class="about-panels reveal">
+            <article class="info-card">
+              <h3>Why locals come back</h3>
+              <ul class="feature-list">
+                <li>Warm, rustic dining room and pub-style bar seating</li>
+                <li>Classic comfort food with hearty house favorites</li>
+                <li>Friendly team that makes everyone feel like a regular</li>
+              </ul>
+            </article>
+            <article class="info-card accent-card">
+              <p class="accent-label">Facebook Rating</p>
+              <strong>5.0 ★★★★★</strong>
+              <span>Backed by glowing neighborhood reviews</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reviews section -->
+      <section class="section section-dark" id="reviews">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Reviews</p>
+            <h2>Friendly service, great food, and a room full of regulars.</h2>
+            <div class="rating-badge" aria-label="Average Facebook rating">
+              <span class="rating-value">5.0</span>
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span class="rating-label">Facebook reviews</span>
+            </div>
+          </div>
+          <div class="review-grid" id="review-grid"></div>
+        </div>
+      </section>
+
+      <!-- Menu section -->
+      <section class="section" id="menu">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Menu</p>
+            <h2>Built to grow with the full menu, organized for quick updates.</h2>
+            <p class="section-intro">
+              Featured favorites are grouped by category so new dishes and full
+              sections can be added without rebuilding the layout.
+            </p>
+          </div>
+
+          <div class="menu-shell reveal">
+            <div class="menu-toolbar">
+              <p>Featured menu</p>
+              <a class="menu-jump" href="#contact">Ask about catering or specials</a>
+            </div>
+            <div class="menu-grid" id="menu-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Specials section -->
+      <section class="section section-accent" id="specials">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Weekly Specials</p>
+            <h2>Reasons to stop in any night of the week.</h2>
+          </div>
+          <div class="specials-grid" id="specials-grid"></div>
+        </div>
+      </section>
+
+      <!-- Hours and location section -->
+      <section class="section" id="location">
+        <div class="container location-layout">
+          <div class="section-copy reveal">
+            <p class="eyebrow">Hours &amp; Location</p>
+            <h2>Visit Hillside in downtown Ansonia.</h2>
+
+            <div class="location-card">
+              <p class="location-label">Address</p>
+              <p>20 N Spring St, Ansonia, CT</p>
+            </div>
+
+            <div class="location-card">
+              <p class="location-label">Phone</p>
+              <p><a href="tel:12037322451">(203) 732-2451</a></p>
+            </div>
+
+            <div class="location-card hours-card">
+              <p class="location-label">Hours</p>
+              <ul id="hours-list"></ul>
+            </div>
+          </div>
+
+          <div class="map-panel reveal">
+            <iframe
+              title="Map to Hillside Neighborhood Cafe and Pub"
+              src="https://www.google.com/maps?q=20%20N%20Spring%20St,%20Ansonia,%20CT&z=15&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- Social media section -->
+      <section class="section section-dark" id="social">
+        <div class="container social-layout">
+          <div class="section-copy reveal">
+            <p class="eyebrow">Social Media</p>
+            <h2>Keep up with specials, game nights, and pub updates.</h2>
+            <p>
+              Follow Hillside Neighborhood Cafe and Pub on Facebook, and keep an
+              eye on Instagram for upcoming posts and photo updates.
+            </p>
+            <div class="social-links" id="social-links"></div>
+          </div>
+
+          <aside class="social-card reveal">
+            <p class="social-card-label">Community Spot</p>
+            <h3>Made for regulars and first-timers alike.</h3>
+            <p>
+              The atmosphere is relaxed, the food is hearty, and there is always
+              a reason to stay for one more round, one more dessert, or the next
+              quarter of the game.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Contact section -->
+      <section class="section" id="contact">
+        <div class="container contact-layout">
+          <div class="section-copy reveal">
+            <p class="eyebrow">Contact</p>
+            <h2>Send a note to the pub.</h2>
+            <p>
+              Have a question about the menu, weekly specials, or hosting your
+              group? Reach out below.
+            </p>
+          </div>
+
+          <form class="contact-form reveal">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" />
+
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="you@example.com"
+            />
+
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Tell us how we can help."
+            ></textarea>
+
+            <button class="button button-primary" type="submit">
+              Send Message
+            </button>
+            <p class="form-note">Demo contact form for layout and styling purposes.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>Hillside Neighborhood Cafe and Pub</p>
+        <a href="tel:12037322451">(203) 732-2451</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
